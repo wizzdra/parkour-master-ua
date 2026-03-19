@@ -1,0 +1,53 @@
+<!doctype html>
+<html lang="uk">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>2D Walk Game</title>
+    <link rel="stylesheet" href="./styles.css" />
+  </head>
+  <body>
+    <div id="menu" class="menu" role="dialog" aria-modal="true" aria-label="Start menu">
+      <div class="menuCard">
+        <h1 class="menuTitle">Parkour master UA</h1>
+        <label class="fieldLabel" for="nickInput">Нікнейм</label>
+        <input
+          id="nickInput"
+          class="menuInput"
+          type="text"
+          maxlength="20"
+          placeholder="Напр. Ivan"
+          autocomplete="nickname"
+        />
+        <div class="menuActions">
+          <button id="startBtn" class="menuButton" type="button">Шпіляти</button>
+          <button id="leaderboardBtn" class="menuButton menuButtonSecondary" type="button">Список лідерів</button>
+        </div>
+        <p class="menuHint">Рух: ←/→ або A/D. Стрибок: Space/↑/W (двійний). Після фінішу: натисни R.</p>
+      </div>
+    </div>
+
+    <div id="endOverlay" class="overlay" role="dialog" aria-modal="true" aria-label="Finish menu" style="display: none">
+      <div class="menuCard endCard">
+        <h2 class="endTitle">Фініш!</h2>
+        <p class="endTime" id="endTimeText">Час: --:--.--</p>
+        <div class="endButtons">
+          <button id="restartBtn" class="menuButton" type="button">Рестарт</button>
+          <button id="leaderboardBtnEnd" class="menuButton menuButtonSecondary" type="button">Список лідерів</button>
+          <button id="exitBtn" class="menuButton menuButtonTertiary" type="button">В головне меню</button>
+        </div>
+      </div>
+    </div>
+
+    <div id="leaderOverlay" class="overlay" role="dialog" aria-modal="true" aria-label="Leaderboard" style="display: none">
+      <div class="menuCard lbCard">
+        <h2 class="lbTitle">Список лідерів</h2>
+        <ol id="leaderList" class="leaderList"></ol>
+        <button id="closeLeaderBtn" class="menuButton menuButtonTertiary" type="button">Назад</button>
+      </div>
+    </div>
+
+    <canvas id="game" aria-label="Game canvas"></canvas>
+    <script src="./game.js"></script>
+  </body>
+</html>

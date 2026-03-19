@@ -1,0 +1,169 @@
+html,
+body {
+  width: 100%;
+  height: 100%;
+  margin: 0;
+  overflow: hidden;
+  background: linear-gradient(#7ec8ff 0%, #cfeeff 35%, #6fb6ff 100%);
+  font-family: ui-sans-serif, system-ui, -apple-system, Segoe UI, Roboto, Arial, sans-serif;
+}
+
+#game {
+  display: block;
+  width: 100vw;
+  height: 100vh;
+}
+
+.menu {
+  position: fixed;
+  inset: 0;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  z-index: 10;
+  background: transparent;
+}
+
+.menu::before {
+  content: '';
+  position: absolute;
+  inset: 0;
+  background:
+    radial-gradient(circle at 10% 20%, rgba(255, 255, 255, 0.95) 0 34px, transparent 35px),
+    radial-gradient(circle at 22% 28%, rgba(255, 255, 255, 0.9) 0 44px, transparent 45px),
+    radial-gradient(circle at 40% 18%, rgba(255, 255, 255, 0.92) 0 38px, transparent 39px),
+    radial-gradient(circle at 58% 26%, rgba(255, 255, 255, 0.88) 0 52px, transparent 53px),
+    radial-gradient(circle at 74% 16%, rgba(255, 255, 255, 0.92) 0 40px, transparent 41px),
+    radial-gradient(circle at 86% 30%, rgba(255, 255, 255, 0.9) 0 48px, transparent 49px);
+  opacity: 0.55;
+  pointer-events: none;
+}
+
+.menuCard {
+  width: min(520px, calc(100vw - 32px));
+  padding: 22px 18px;
+  border-radius: 14px;
+  background: rgba(20, 26, 45, 0.92);
+  box-shadow: 0 18px 50px rgba(0, 0, 0, 0.35);
+  color: #e8ecff;
+  text-align: center;
+}
+
+.menuTitle {
+  margin: 0 0 12px;
+  font-size: 30px;
+  letter-spacing: 0.2px;
+}
+
+.menuButton {
+  appearance: none;
+  border: 0;
+  width: min(260px, 100%);
+  padding: 12px 16px;
+  border-radius: 10px;
+  cursor: pointer;
+  font-size: 18px;
+  font-weight: 700;
+  color: #0b1020;
+  background: #ffffff;
+}
+
+.menuButtonSecondary {
+  background: rgba(255, 255, 255, 0.88);
+}
+
+.menuButtonTertiary {
+  background: rgba(255, 255, 255, 0.78);
+}
+
+.menuButton:active {
+  transform: translateY(1px);
+}
+
+.menuHint {
+  margin: 12px 0 0;
+  font-size: 14px;
+  color: rgba(232, 236, 255, 0.8);
+}
+
+.overlay {
+  position: fixed;
+  inset: 0;
+  z-index: 20;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  background: rgba(0, 0, 0, 0.25);
+  backdrop-filter: blur(7px);
+}
+
+.hidden {
+  display: none !important;
+}
+
+.fieldLabel {
+  display: block;
+  margin: 2px 0 8px;
+  font-weight: 700;
+  text-align: left;
+  color: rgba(232, 236, 255, 0.9);
+}
+
+.menuInput {
+  width: 100%;
+  padding: 12px 12px;
+  border-radius: 10px;
+  border: 1px solid rgba(255, 255, 255, 0.2);
+  background: rgba(255, 255, 255, 0.92);
+  color: #0b1020;
+  font-size: 16px;
+  outline: none;
+}
+
+.menuInput:focus {
+  border-color: rgba(60, 140, 255, 0.65);
+}
+
+.menuActions {
+  display: flex;
+  flex-direction: column;
+  gap: 10px;
+  margin-top: 14px;
+}
+
+.endCard {
+  width: min(560px, calc(100vw - 32px));
+  padding: 24px 18px;
+}
+
+.endTitle {
+  margin: 0 0 6px;
+  font-size: 34px;
+}
+
+.endTime {
+  margin: 0;
+  color: rgba(232, 236, 255, 0.9);
+}
+
+.endButtons {
+  display: flex;
+  flex-direction: column;
+  gap: 10px;
+  margin-top: 16px;
+}
+
+.leaderList {
+  margin: 14px 0 0;
+  padding: 0 18px;
+  text-align: left;
+  color: rgba(232, 236, 255, 0.92);
+  max-height: 320px;
+  overflow: auto;
+}
+
+.leaderList li {
+  margin: 8px 0;
+  font-size: 16px;
+}
+
